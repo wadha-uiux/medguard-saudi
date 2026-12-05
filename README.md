@@ -15,10 +15,6 @@
   <a href="https://img.shields.io/badge/prototype-educational_only-F2B84B" target="_blank"><img src="https://img.shields.io/badge/prototype-educational_only-F2B84B" alt="Prototype"></a>
 </p>
 
-<p align="center">
-  <a href="README.ar.md"><b>🇸🇦 النسخة العربية — اقرأ الدليل بالعربية</b></a>
-</p>
-
 ---
 
 **MedGuard Saudi** is a working prototype of a medication-adherence web app built around one idea: the pharmacy sticker on a medicine box — **a colour, a number, and a symbol** — can carry everything a patient needs. It gives every member of the care circle their own screen: the patient tracks today's doses, the caregiver watches over missed doses, the pharmacist approves and sets limits, and the doctor follows up through consent-gated, read-only access.
@@ -139,8 +135,8 @@ Issues and pull requests are welcome. Before opening a PR:
 
 ## Team
 
-| [<img src="https://avatars.githubusercontent.com/u/349929104?v=4&s=96" width="88" alt="Wadha" style="border-radius: 50%;">](https://github.com/wadha-uiux) | [<img src="https://avatars.githubusercontent.com/u/296670347?v=4&s=96" width="88" alt="muhamedaldias" style="border-radius: 50%;">](https://github.com/muhamedaldias) | [<img src="https://avatars.githubusercontent.com/u/356302636?v=4&s=96" width="88" alt="Rawan" style="border-radius: 50%;">](https://github.com/Ron-67hu) |
+| [<img src=".github/avatar-wadha-uiux.svg" width="88" alt="Wadha">](https://github.com/wadha-uiux) | [<img src=".github/avatar-muhamedaldias.svg" width="88" alt="muhamedaldias">](https://github.com/muhamedaldias) | [<img src=".github/avatar-Ron-67hu.svg" width="88" alt="Rawan">](https://github.com/Ron-67hu) |
 |:---:|:---:|:---:|
 | **Wadha** | **Muhammed** | **Rawan** |
-| Project owner · [@wadha-uiux](https://github.com/wadha-uiux) | Core contributor · [@muhamedaldias](https://github.com/muhamedaldias) | Contributor · [@Ron-67hu](https://github.com/Ron-67hu) |
+| Project owner · [@wadha-uiux](https://github.com/wadha-uiux) | Core developer · [@muhamedaldias](https://github.com/muhamedaldias) | Developer · [@Ron-67hu](https://github.com/Ron-67hu) |
 
